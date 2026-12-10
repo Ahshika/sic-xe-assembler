@@ -1,0 +1,13 @@
+.venv/
+build/
+dist/
+installer/
+__pycache__/
+*.spec
+.pytest_cache/
+*_output/
+*.lnk
+test-results/
+.ua/
+.understand-anything/
+.env
